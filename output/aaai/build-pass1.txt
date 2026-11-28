@@ -1,0 +1,100 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/size10.clo)) (./aaai2027.sty
+Conference Style for AAAI for LaTeX 2e
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/newtx/newtxtext.sty `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes and its extensions (msharpe) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/xpatch/xpatch.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/xkeyval/xkeyval.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkeyval.tex (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkvutils.tex (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/keyval.tex)))) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.tex)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/ifthen.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/carlisle/scalefnt.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/kastrup/binhex.tex) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/fontaxes/fontaxes.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/fontaxes/fontaxes-v1.sty))) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/psnfss/helvet.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/psnfss/courier.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/placeins/placeins.sty)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/url/url.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/natbib/natbib.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/caption/caption.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/tools/array.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/listings.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/lstpatch.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/lstmisc.sty) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/listings.cfg)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/newtx/t1ntxtlf.fd) (./main.aux) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/psnfss/t1pcr.fd) [1{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}] [2{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}] (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd) [3{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}]
+Underfull \hbox (badness 1038) in paragraph at lines 294--295
+\T1/ntxtlf/m/n/10 Models never write num-bers into the pro-gram. They
+
+Underfull \hbox (badness 1755) in paragraph at lines 294--295
+\T1/ntxtlf/m/n/10 ref-er-ence cat-a-log IDs ($\T1/pcr/m/n/10 A013$\T1/ntxtlf/m/n/10 ), ear-lier steps ($\T1/pcr/m/n/10 #0$\T1/ntxtlf/m/n/10 ) or
+
+Underfull \hbox (badness 1661) in paragraph at lines 294--295
+\T1/ntxtlf/m/n/10 ($\T1/pcr/m/n/10 number$\T1/ntxtlf/m/n/10 , $\T1/pcr/m/n/10 percent$\T1/ntxtlf/m/n/10 , $\T1/pcr/m/n/10 fraction$\T1/ntxtlf/m/n/10 ). A gram-mar con-
+
+Underfull \hbox (badness 10000) in paragraph at lines 294--295
+\T1/pcr/m/n/10 "INSUFFICIENT" ,[] "answer _ unit" ,[] "steps" :
+
+Underfull \hbox (badness 3068) in paragraph at lines 294--295
+\T1/pcr/m/n/10 [{op ,[] left ,[] right} ] }$\T1/ntxtlf/m/n/10 . The de-ter-min-is-tic ex-ecu-tor
+[4] [5] [6] [7]
+Underfull \hbox (badness 4429) in paragraph at lines 423--424
+[]\T1/ntxtlf/m/n/10 9. \T1/ntxtlf/b/n/10 De-ter-min-ism. \T1/ntxtlf/m/n/10 Seeds, draw counts and in-put
+
+Underfull \hbox (badness 4899) in paragraph at lines 423--424
+\T1/ntxtlf/m/n/10 hashes are fixed. Ev-ery num-ber in Sec-tion 6.13
+
+Underfull \hbox (badness 7344) in paragraph at lines 423--424
+\T1/ntxtlf/m/n/10 is re-gen-er-ated by $\T1/pcr/m/n/10 scripts / reporting / paper _
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--430
+\T1/ntxtlf/m/n/10 ($\T1/pcr/m/n/10 AGERE / runs / lab _ tiers _ v1 / lab -[] 16 -[] 115gb -[]
+
+Underfull \hbox (badness 2435) in paragraph at lines 429--430
+\T1/pcr/m/n/10 recovery -[] 02/$\T1/ntxtlf/m/n/10 ), with a checksum-protected ex-port
+
+Underfull \hbox (badness 2837) in paragraph at lines 429--430
+\T1/pcr/m/n/10 scripts / reporting / paper _ figures . py$\T1/ntxtlf/m/n/10 , which
+
+Underfull \vbox (badness 1365) has occurred while \output is active [8] [9 <./figures/tier8/figure1_headline_metrics.png>] [10] [11 <./figures/paper/P08_tier8_inventory.png>] [12 <./figures/tier16_v2/01_outcome_profiles.png (PNG copy)>] [13 <./figures/paper/P01_paired_transitions.png> <./figures/paper/P03_report_scatter.png>] [14 <./figures/tier16_v2/02_primary_effects.png (PNG copy)>] [15 <./figures/paper/P02_bootstrap_distributions.png> <./figures/tier16_v2/11_cluster_sensitivity.png (PNG copy)>] [16 <./figures/tier16_v2/03_candidate_funnel.png (PNG copy)>] [17 <./figures/tier16_v2/06_repair_cost.png (PNG copy)> <./figures/tier16_v2/04_metric_concordance.png (PNG copy)>] [18 <./figures/paper/P04_program_complexity.png>]
+Underfull \hbox (badness 1062) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 This sub-sec-tion ap-plies ev-ery test de-fined in Sec-tion
+
+Underfull \hbox (badness 1675) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 ques-tions where the event oc-curs on the right arm
+
+Underfull \hbox (badness 1442) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 left in per-cent-age points. All val-ues are re-gen-er-ated
+
+Underfull \hbox (badness 10000) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 by $\T1/pcr/m/n/10 scripts / reporting / paper _ statistical _
+
+Underfull \hbox (badness 3746) in paragraph at lines 912--913
+\T1/pcr/m/n/10 statistical _ tests . {json ,[] csv}$\T1/ntxtlf/m/n/10 , 126 end-point
+[19 <./figures/tier16_v2/10_retrieval_strata.png (PNG copy)>] [20 <./figures/paper/P05_latency_distributions.png> <./figures/paper/P07_stage_costs.png>] [21 <./figures/tier16_v2/12_disk_vs_resident.png (PNG copy)> <./figures/paper/P06_memory_timelines.png>] [22 <./figures/tier16_v2/08_utility_sensitivity.png (PNG copy)> <./figures/paper/P09_utility_kappa.png>] [23 <./figures/tier16_v2/07_risk_coverage.png (PNG copy)>] [24] [25] [26] [27] [28] [29]
+Underfull \hbox (badness 4193) in paragraph at lines 1336--1337
+\T1/ntxtlf/m/n/10 Source lines (abridged): $\T1/pcr/m/n/10 L02operating _ profit _
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 13000000 ; current _ assets _ pkr = 211000000 ;
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 current _ liabilities _ pkr = 70000000$\T1/ntxtlf/m/n/10 ; $\T1/pcr/m/n/10 L04e -[]
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 CIBstatus = ADVERSE _ LINE _ REVIEW _ REQUIRED ;
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 last _ review _ date = NOT _ PROVIDED$\T1/ntxtlf/m/n/10 . The la-bel
+[30]
+Underfull \vbox (badness 4686) has occurred while \output is active [31] [32] [33] (./main.bbl
+Underfull \hbox (badness 1721) in paragraph at lines 10--13
+[]\T1/ntxtlf/m/n/10 Alquwayfili, A. 2025.  Quanti-gence: A Multi-Agent
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--13
+\T1/ntxtlf/m/n/10 AI Frame-work for Quan-tum Se-cu-rity Re-search.
+
+Underfull \hbox (badness 1337) in paragraph at lines 75--78
+\T1/ntxtlf/m/n/10 work for Ver-i-fy-ing LLM-Generated Fi-nan-cial Claims.
+[34]
+Underfull \hbox (badness 1142) in paragraph at lines 125--128
+[]\T1/ntxtlf/m/n/10 Krishna, S.; et al. 2024.  Fact, Fetch, and Rea-son:
+[35])
+Underfull \hbox (badness 3333) in paragraph at lines 1581--1582
+\T1/ntxtlf/b/n/10 SAS\T1/ntxtlf/m/n/10 : single-agent sys-tem (one model per-forms all
+[36] [37] (./main.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
+(see the transcript file for additional information)<d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on main.pdf (37 pages, 2429442 bytes).
+Transcript written on main.log.

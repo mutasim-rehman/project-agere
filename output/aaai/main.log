@@ -1,0 +1,673 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.21)  6 NOV 2026 20:26
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+) (./aaai2027.sty
+Package: aaai2027 2027/05/04 AAAI 2027 Submission format
+
+Conference Style for AAAI for LaTeX 2e
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/newtx/newtxtext.sty
+Package: newtxtext 2024/04/01 v1.744(Michael Sharpe) latex and unicode latex support for TeXGyreTermesX
+ `newtxtext' v1.744, 2024/04/01 Text macros taking advantage of TeXGyre Termes and its extensions (msharpe) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/xpatch/xpatch.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2026-09-09 L3 programming layer (loader) 
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/l3kernel/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count284
+))
+Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2025-10-09 L3 Experimental document command parser
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count285
+)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkeyval.tex (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks17
+\XKV@tempa@toks=\toks18
+\XKV@tempb@toks=\toks19
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xkeyval/keyval.tex))
+\XKV@depth=\count286
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.sty (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/xstring/xstring.tex
+\xs_counta=\count287
+\xs_countb=\count288
+)
+Package: xstring 2023/08/22 v1.86 String manipulations (CT)
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/carlisle/scalefnt.sty)
+LaTeX Font Info:    Setting ntxLF sub-encoding to TS1/0 on input line 24.
+LaTeX Font Info:    Setting ntxTLF sub-encoding to TS1/0 on input line 24.
+LaTeX Font Info:    Setting ntxOsF sub-encoding to TS1/0 on input line 24.
+LaTeX Font Info:    Setting ntxTOsF sub-encoding to TS1/0 on input line 24.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/generic/kastrup/binhex.tex)
+\ntx@tmpcnta=\count289
+\ntx@cnt=\count290
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/fontaxes/fontaxes.sty
+Package: fontaxes 2026-01-02 v2.0.2 Font selection axes (deprecated)
+Applying: [0000-00-00] Fall back to v1 on input line 76.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/fontaxes/fontaxes-v1.sty
+Package: fontaxes 2020/07/21 v1.0e Font selection axes
+LaTeX Info: Redefining \upshape on input line 29.
+LaTeX Info: Redefining \itshape on input line 31.
+LaTeX Info: Redefining \slshape on input line 33.
+LaTeX Info: Redefining \swshape on input line 35.
+LaTeX Info: Redefining \scshape on input line 37.
+LaTeX Info: Redefining \sscshape on input line 39.
+LaTeX Info: Redefining \ulcshape on input line 41.
+LaTeX Info: Redefining \textsw on input line 47.
+LaTeX Info: Redefining \textssc on input line 48.
+LaTeX Info: Redefining \textulc on input line 49.
+))
+\tx@sixem=\dimen151
+\tx@y=\dimen152
+\tx@x=\dimen153
+\tx@tmpdima=\dimen154
+\tx@tmpdimb=\dimen155
+\tx@tmpdimc=\dimen156
+\tx@tmpdimd=\dimen157
+\tx@tmpdime=\dimen158
+\tx@tmpdimf=\dimen159
+\tx@dimA=\dimen160
+\tx@dimAA=\dimen161
+\tx@dimB=\dimen162
+\tx@dimBB=\dimen163
+\tx@dimC=\dimen164
+LaTeX Info: Redefining \oldstylenums on input line 902.
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/psnfss/helvet.sty
+Package: helvet 2020/03/25 PSNFSS-v9.3 (WaS) 
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/psnfss/courier.sty
+Package: courier 2020/03/25 PSNFSS-v9.3 (WaS) 
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/placeins/placeins.sty
+Package: placeins 2005/04/18  v 2.2
+)
+\titlebox=\skip51
+\aaai@thanksins=\insert252
+\aaai@copyrightins=\insert251
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen165
+\Gin@req@width=\dimen166
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/natbib/natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip52
+\bibsep=\skip53
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count291
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen167
+\captionmargin=\dimen168
+\caption@leftmargin=\dimen169
+\caption@rightmargin=\dimen170
+\caption@width=\dimen171
+\caption@indent=\dimen172
+\caption@parindent=\dimen173
+\caption@hangindent=\dimen174
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count292
+\c@continuedfloat=\count293
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen175
+\lightrulewidth=\dimen176
+\cmidrulewidth=\dimen177
+\belowrulesep=\dimen178
+\belowbottomsep=\dimen179
+\aboverulesep=\dimen180
+\abovetopsep=\dimen181
+\cmidrulesep=\dimen182
+\cmidrulekern=\dimen183
+\defaultaddspace=\dimen184
+\@cmidla=\count294
+\@cmidlb=\count295
+\@aboverulesep=\dimen185
+\@belowrulesep=\dimen186
+\@thisruleclass=\count296
+\@lastruleclass=\count297
+\@thisrulewidth=\dimen187
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/tools/array.sty
+Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen188
+\ar@mcellbox=\box53
+\extrarowheight=\dimen189
+\NC@list=\toks20
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box54
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2026/05/19 v2.18d AMS math features
+\@mathmargin=\skip56
+
+For additional information on amsmath, use the `?' option.
+(d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen190
+)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen191
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count298
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count299
+\leftroot@=\count300
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count301
+\DOTSCASE@=\count302
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box55
+\strutbox@=\box56
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen192
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count303
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count304
+\dotsspace@=\muskip18
+\c@parentequation=\count305
+\dspbrk@lvl=\count306
+\tag@help=\toks22
+\row@=\count307
+\column@=\count308
+\maxfields@=\count309
+\andhelp@=\toks23
+\eqnshift@=\dimen193
+\alignsep@=\dimen194
+\tagshift@=\dimen195
+\tagwidth@=\dimen196
+\totwidth@=\dimen197
+\lineht@=\dimen198
+\@envbody=\toks24
+\multlinegap=\skip57
+\multlinetaggap=\skip58
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2965.
+LaTeX Info: Redefining \] on input line 2966.
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count310
+\lst@gtempboxa=\box57
+\lst@token=\toks26
+\lst@length=\count311
+\lst@currlwidth=\dimen199
+\lst@column=\count312
+\lst@pos=\count313
+\lst@lostspace=\dimen256
+\lst@width=\dimen257
+\lst@newlines=\count314
+\lst@lineno=\count315
+\lst@maxwidth=\dimen258
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count316
+\lst@skipnumbers=\count317
+\lst@framebox=\box58
+) (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+   defining Unicode char U+2212 (decimal 8722)
+   defining Unicode char U+00D7 (decimal 215)
+   defining Unicode char U+00F7 (decimal 247)
+   defining Unicode char U+2264 (decimal 8804)
+   defining Unicode char U+2248 (decimal 8776)
+   defining Unicode char U+2192 (decimal 8594)
+   defining Unicode char U+2190 (decimal 8592)
+   defining Unicode char U+2194 (decimal 8596)
+   defining Unicode char U+2193 (decimal 8595)
+   defining Unicode char U+0394 (decimal 916)
+   defining Unicode char U+03C7 (decimal 967)
+   defining Unicode char U+03B1 (decimal 945)
+   defining Unicode char U+03BB (decimal 955)
+   defining Unicode char U+03BA (decimal 954)
+   defining Unicode char U+2227 (decimal 8743)
+   defining Unicode char U+00B7 (decimal 183)
+   defining Unicode char U+207B (decimal 8315)
+   defining Unicode char U+2070 (decimal 8304)
+   defining Unicode char U+00B9 (decimal 185)
+   defining Unicode char U+00B2 (decimal 178)
+   defining Unicode char U+00B3 (decimal 179)
+   defining Unicode char U+2074 (decimal 8308)
+   defining Unicode char U+2075 (decimal 8309)
+   defining Unicode char U+2076 (decimal 8310)
+   defining Unicode char U+2077 (decimal 8311)
+   defining Unicode char U+2078 (decimal 8312)
+   defining Unicode char U+2079 (decimal 8313)
+LaTeX Font Info:    Trying to load font information for T1+ntxtlf on input line 50.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/newtx/t1ntxtlf.fd
+File: t1ntxtlf.fd 2021/05/24 v1.1 font definition file for T1/ntx/tlf
+)
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 10.0pt on input line 50.
+ (./main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 50.
+LaTeX Font Info:    ... okay on input line 50.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 50.
+LaTeX Font Info:    ... okay on input line 50.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 50.
+LaTeX Font Info:    ... okay on input line 50.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 50.
+LaTeX Font Info:    ... okay on input line 50.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 50.
+LaTeX Font Info:    ... okay on input line 50.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 50.
+LaTeX Font Info:    ... okay on input line 50.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 50.
+LaTeX Font Info:    ... okay on input line 50.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+\c@mv@tabular=\count318
+\c@mv@boldtabular=\count319
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+\c@lstlisting=\count320
+\c@aaai@eqfn=\count321
+\c@aaai@corrfn=\count322
+\titlearea=\box59
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 14.4pt on input line 51.
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 14.4pt on input line 51.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 12.0pt on input line 51.
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 12.0pt on input line 51.
+\actualheight=\skip59
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 10.0pt on input line 52.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 9.0pt on input line 52.
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 9.0pt on input line 53.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 55.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 55.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 6.0pt on input line 57.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 10.95pt on input line 66.
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 10.95pt on input line 66.
+LaTeX Font Info:    Trying to load font information for T1+pcr on input line 70.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/psnfss/t1pcr.fd
+File: t1pcr.fd 2001/06/04 font definitions for T1/pcr.
+) [1{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc}
+
+
+
+]
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 7.0pt on input line 109.
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
+(Font)              scaled to size 5.0pt on input line 109.
+ [2{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
+(Font)              scaled to size 10.0pt on input line 127.
+LaTeX Font Info:    Trying to load font information for TS1+ntxtlf on input line 152.
+ (d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/tex/latex/newtx/ts1ntxtlf.fd
+File: ts1ntxtlf.fd 2015/01/18 v1.0 fd file for TS1/ntxtlf
+)
+LaTeX Font Info:    Font shape `TS1/ntxtlf/m/n' will be
+(Font)              scaled to size 10.0pt on input line 152.
+ [3{d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc}]
+Underfull \hbox (badness 1038) in paragraph at lines 294--295
+\T1/ntxtlf/m/n/10 Models never write num-bers into the pro-gram. They
+ []
+
+
+Underfull \hbox (badness 1755) in paragraph at lines 294--295
+\T1/ntxtlf/m/n/10 ref-er-ence cat-a-log IDs ($\T1/pcr/m/n/10 A013$\T1/ntxtlf/m/n/10 ), ear-lier steps ($\T1/pcr/m/n/10 #0$\T1/ntxtlf/m/n/10 ) or
+ []
+
+
+Underfull \hbox (badness 1661) in paragraph at lines 294--295
+\T1/ntxtlf/m/n/10 ($\T1/pcr/m/n/10 number$\T1/ntxtlf/m/n/10 , $\T1/pcr/m/n/10 percent$\T1/ntxtlf/m/n/10 , $\T1/pcr/m/n/10 fraction$\T1/ntxtlf/m/n/10 ). A gram-mar con-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 294--295
+\T1/pcr/m/n/10 "INSUFFICIENT" ,[] "answer _ unit" ,[] "steps" :
+ []
+
+
+Underfull \hbox (badness 3068) in paragraph at lines 294--295
+\T1/pcr/m/n/10 [{op ,[] left ,[] right} ] }$\T1/ntxtlf/m/n/10 . The de-ter-min-is-tic ex-ecu-tor
+ []
+
+[4] [5] [6] [7]
+Underfull \hbox (badness 4429) in paragraph at lines 423--424
+[]\T1/ntxtlf/m/n/10 9. \T1/ntxtlf/b/n/10 De-ter-min-ism. \T1/ntxtlf/m/n/10 Seeds, draw counts and in-put
+ []
+
+
+Underfull \hbox (badness 4899) in paragraph at lines 423--424
+\T1/ntxtlf/m/n/10 hashes are fixed. Ev-ery num-ber in Sec-tion 6.13
+ []
+
+
+Underfull \hbox (badness 7344) in paragraph at lines 423--424
+\T1/ntxtlf/m/n/10 is re-gen-er-ated by $\T1/pcr/m/n/10 scripts / reporting / paper _
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--430
+\T1/ntxtlf/m/n/10 ($\T1/pcr/m/n/10 AGERE / runs / lab _ tiers _ v1 / lab -[] 16 -[] 115gb -[]
+ []
+
+
+Underfull \hbox (badness 2435) in paragraph at lines 429--430
+\T1/pcr/m/n/10 recovery -[] 02/$\T1/ntxtlf/m/n/10 ), with a checksum-protected ex-port
+ []
+
+
+Underfull \hbox (badness 2837) in paragraph at lines 429--430
+\T1/pcr/m/n/10 scripts / reporting / paper _ figures . py$\T1/ntxtlf/m/n/10 , which
+ []
+
+<figures/tier8/figure1_headline_metrics.png, id=41, 650.43pt x 397.485pt>
+File: figures/tier8/figure1_headline_metrics.png Graphic file (type png)
+<use figures/tier8/figure1_headline_metrics.png>
+Package pdftex.def Info: figures/tier8/figure1_headline_metrics.png  used on input line 466.
+(pdftex.def)             Requested size: 457.6699pt x 279.68716pt.
+
+Underfull \vbox (badness 1365) has occurred while \output is active []
+
+ [8] [9 <./figures/tier8/figure1_headline_metrics.png>]
+<figures/paper/P08_tier8_inventory.png, id=50, 794.97pt x 448.074pt>
+File: figures/paper/P08_tier8_inventory.png Graphic file (type png)
+<use figures/paper/P08_tier8_inventory.png>
+Package pdftex.def Info: figures/paper/P08_tier8_inventory.png  used on input line 530.
+(pdftex.def)             Requested size: 496.21213pt x 279.68318pt.
+<figures/tier16_v2/01_outcome_profiles.png, id=51, 481.8pt x 311.29634pt>
+File: figures/tier16_v2/01_outcome_profiles.png Graphic file (type png)
+<use figures/tier16_v2/01_outcome_profiles.png>
+Package pdftex.def Info: figures/tier16_v2/01_outcome_profiles.png  used on input line 578.
+(pdftex.def)             Requested size: 432.88081pt x 279.68912pt.
+<figures/paper/P01_paired_transitions.png, id=52, 794.97pt x 346.896pt>
+File: figures/paper/P01_paired_transitions.png Graphic file (type png)
+<use figures/paper/P01_paired_transitions.png>
+Package pdftex.def Info: figures/paper/P01_paired_transitions.png  used on input line 606.
+(pdftex.def)             Requested size: 505.9042pt x 220.75818pt.
+<figures/paper/P03_report_scatter.png, id=53, 520.344pt x 433.62pt>
+File: figures/paper/P03_report_scatter.png Graphic file (type png)
+<use figures/paper/P03_report_scatter.png>
+Package pdftex.def Info: figures/paper/P03_report_scatter.png  used on input line 613.
+(pdftex.def)             Requested size: 335.63121pt x 279.69267pt.
+<figures/tier16_v2/02_primary_effects.png, id=54, 481.8pt x 291.22133pt>
+File: figures/tier16_v2/02_primary_effects.png Graphic file (type png)
+<use figures/tier16_v2/02_primary_effects.png>
+Package pdftex.def Info: figures/tier16_v2/02_primary_effects.png  used on input line 658.
+(pdftex.def)             Requested size: 462.70653pt x 279.68037pt.
+<figures/paper/P02_bootstrap_distributions.png, id=55, 794.97pt x 303.534pt>
+File: figures/paper/P02_bootstrap_distributions.png Graphic file (type png)
+<use figures/paper/P02_bootstrap_distributions.png>
+Package pdftex.def Info: figures/paper/P02_bootstrap_distributions.png  used on input line 665.
+(pdftex.def)             Requested size: 505.9042pt x 193.1634pt.
+<figures/tier16_v2/11_cluster_sensitivity.png, id=56, 481.8pt x 291.22133pt>
+File: figures/tier16_v2/11_cluster_sensitivity.png Graphic file (type png)
+<use figures/tier16_v2/11_cluster_sensitivity.png>
+Package pdftex.def Info: figures/tier16_v2/11_cluster_sensitivity.png  used on input line 672.
+(pdftex.def)             Requested size: 462.70653pt x 279.68037pt.
+<figures/tier16_v2/03_candidate_funnel.png, id=57, 481.8pt x 286.13567pt>
+File: figures/tier16_v2/03_candidate_funnel.png Graphic file (type png)
+<use figures/tier16_v2/03_candidate_funnel.png>
+Package pdftex.def Info: figures/tier16_v2/03_candidate_funnel.png  used on input line 713.
+(pdftex.def)             Requested size: 470.9404pt x 279.68625pt.
+<figures/tier16_v2/06_repair_cost.png, id=58, 481.8pt x 286.13567pt>
+File: figures/tier16_v2/06_repair_cost.png Graphic file (type png)
+<use figures/tier16_v2/06_repair_cost.png>
+Package pdftex.def Info: figures/tier16_v2/06_repair_cost.png  used on input line 742.
+(pdftex.def)             Requested size: 470.9404pt x 279.68625pt.
+<figures/tier16_v2/04_metric_concordance.png, id=59, 481.8pt x 276.232pt>
+File: figures/tier16_v2/04_metric_concordance.png Graphic file (type png)
+<use figures/tier16_v2/04_metric_concordance.png>
+Package pdftex.def Info: figures/tier16_v2/04_metric_concordance.png  used on input line 768.
+(pdftex.def)             Requested size: 487.83452pt x 279.69177pt.
+<figures/paper/P04_program_complexity.png, id=60, 867.24pt x 346.896pt>
+File: figures/paper/P04_program_complexity.png Graphic file (type png)
+<use figures/paper/P04_program_complexity.png>
+Package pdftex.def Info: figures/paper/P04_program_complexity.png  used on input line 802.
+(pdftex.def)             Requested size: 505.89758pt x 202.35902pt.
+<figures/tier16_v2/10_retrieval_strata.png, id=61, 481.8pt x 281.05pt>
+File: figures/tier16_v2/10_retrieval_strata.png Graphic file (type png)
+<use figures/tier16_v2/10_retrieval_strata.png>
+Package pdftex.def Info: figures/tier16_v2/10_retrieval_strata.png  used on input line 809.
+(pdftex.def)             Requested size: 479.47568pt x 279.69414pt.
+ [10] [11 <./figures/paper/P08_tier8_inventory.png>] [12 <./figures/tier16_v2/01_outcome_profiles.png (PNG copy)>] [13 <./figures/paper/P01_paired_transitions.png> <./figures/paper/P03_report_scatter.png>] [14 <./figures/tier16_v2/02_primary_effects.png (PNG copy)>] [15 <./figures/paper/P02_bootstrap_distributions.png> <./figures/tier16_v2/11_cluster_sensitivity.png (PNG copy)>] [16 <./figures/tier16_v2/03_candidate_funnel.png (PNG copy)>] [17 <./figures/tier16_v2/06_repair_cost.png (PNG copy)> <./figures/tier16_v2/04_metric_concordance.png (PNG copy)>] [18 <./figures/paper/P04_program_complexity.png>]
+<figures/paper/P05_latency_distributions.png, id=95, 722.7pt x 332.442pt>
+File: figures/paper/P05_latency_distributions.png Graphic file (type png)
+<use figures/paper/P05_latency_distributions.png>
+Package pdftex.def Info: figures/paper/P05_latency_distributions.png  used on input line 836.
+(pdftex.def)             Requested size: 505.88655pt x 232.70781pt.
+<figures/paper/P07_stage_costs.png, id=96, 831.105pt x 317.988pt>
+File: figures/paper/P07_stage_costs.png Graphic file (type png)
+<use figures/paper/P07_stage_costs.png>
+Package pdftex.def Info: figures/paper/P07_stage_costs.png  used on input line 843.
+(pdftex.def)             Requested size: 505.89537pt x 193.55995pt.
+<figures/tier16_v2/12_disk_vs_resident.png, id=97, 481.8pt x 281.05pt>
+File: figures/tier16_v2/12_disk_vs_resident.png Graphic file (type png)
+<use figures/tier16_v2/12_disk_vs_resident.png>
+Package pdftex.def Info: figures/tier16_v2/12_disk_vs_resident.png  used on input line 850.
+(pdftex.def)             Requested size: 479.47568pt x 279.69414pt.
+<figures/paper/P06_memory_timelines.png, id=98, 794.97pt x 592.614pt>
+File: figures/paper/P06_memory_timelines.png Graphic file (type png)
+<use figures/paper/P06_memory_timelines.png>
+Package pdftex.def Info: figures/paper/P06_memory_timelines.png  used on input line 857.
+(pdftex.def)             Requested size: 375.18863pt x 279.68607pt.
+<figures/tier16_v2/08_utility_sensitivity.png, id=99, 481.8pt x 321.2pt>
+File: figures/tier16_v2/08_utility_sensitivity.png Graphic file (type png)
+<use figures/tier16_v2/08_utility_sensitivity.png>
+Package pdftex.def Info: figures/tier16_v2/08_utility_sensitivity.png  used on input line 891.
+(pdftex.def)             Requested size: 419.5302pt x 279.6868pt.
+<figures/paper/P09_utility_kappa.png, id=100, 686.565pt x 332.442pt>
+File: figures/paper/P09_utility_kappa.png Graphic file (type png)
+<use figures/paper/P09_utility_kappa.png>
+Package pdftex.def Info: figures/paper/P09_utility_kappa.png  used on input line 898.
+(pdftex.def)             Requested size: 505.88159pt x 244.95319pt.
+<figures/tier16_v2/07_risk_coverage.png, id=101, 481.8pt x 301.125pt>
+File: figures/tier16_v2/07_risk_coverage.png Graphic file (type png)
+<use figures/tier16_v2/07_risk_coverage.png>
+Package pdftex.def Info: figures/tier16_v2/07_risk_coverage.png  used on input line 905.
+(pdftex.def)             Requested size: 447.53268pt x 279.70792pt.
+
+Underfull \hbox (badness 1062) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 This sub-sec-tion ap-plies ev-ery test de-fined in Sec-tion
+ []
+
+
+Underfull \hbox (badness 1675) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 ques-tions where the event oc-curs on the right arm
+ []
+
+
+Underfull \hbox (badness 1442) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 left in per-cent-age points. All val-ues are re-gen-er-ated
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 912--913
+\T1/ntxtlf/m/n/10 by $\T1/pcr/m/n/10 scripts / reporting / paper _ statistical _
+ []
+
+
+Underfull \hbox (badness 3746) in paragraph at lines 912--913
+\T1/pcr/m/n/10 statistical _ tests . {json ,[] csv}$\T1/ntxtlf/m/n/10 , 126 end-point
+ []
+
+[19 <./figures/tier16_v2/10_retrieval_strata.png (PNG copy)>] [20 <./figures/paper/P05_latency_distributions.png> <./figures/paper/P07_stage_costs.png>] [21 <./figures/tier16_v2/12_disk_vs_resident.png (PNG copy)> <./figures/paper/P06_memory_timelines.png>] [22 <./figures/tier16_v2/08_utility_sensitivity.png (PNG copy)> <./figures/paper/P09_utility_kappa.png>]
+LaTeX Font Info:    Font shape `T1/ntxtlf/b/n' will be
+(Font)              scaled to size 7.0pt on input line 938.
+ [23 <./figures/tier16_v2/07_risk_coverage.png (PNG copy)>] [24] [25] [26] [27] [28] [29]
+Underfull \hbox (badness 4193) in paragraph at lines 1336--1337
+\T1/ntxtlf/m/n/10 Source lines (abridged): $\T1/pcr/m/n/10 L02operating _ profit _
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 13000000 ; current _ assets _ pkr = 211000000 ;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 current _ liabilities _ pkr = 70000000$\T1/ntxtlf/m/n/10 ; $\T1/pcr/m/n/10 L04e -[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 CIBstatus = ADVERSE _ LINE _ REVIEW _ REQUIRED ;
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1336--1337
+\T1/pcr/m/n/10 last _ review _ date = NOT _ PROVIDED$\T1/ntxtlf/m/n/10 . The la-bel
+ []
+
+[30]
+Underfull \vbox (badness 4686) has occurred while \output is active []
+
+ [31] [32] [33] (./main.bbl
+Underfull \hbox (badness 1721) in paragraph at lines 10--13
+[]\T1/ntxtlf/m/n/10 Alquwayfili, A. 2025.  Quanti-gence: A Multi-Agent
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--13
+\T1/ntxtlf/m/n/10 AI Frame-work for Quan-tum Se-cu-rity Re-search.
+ []
+
+
+Underfull \hbox (badness 1337) in paragraph at lines 75--78
+\T1/ntxtlf/m/n/10 work for Ver-i-fy-ing LLM-Generated Fi-nan-cial Claims.
+ []
+
+[34]
+Underfull \hbox (badness 1142) in paragraph at lines 125--128
+[]\T1/ntxtlf/m/n/10 Krishna, S.; et al. 2024.  Fact, Fetch, and Rea-son:
+ []
+
+[35])
+Underfull \hbox (badness 3333) in paragraph at lines 1581--1582
+\T1/ntxtlf/b/n/10 SAS\T1/ntxtlf/m/n/10 : single-agent sys-tem (one model per-forms all
+ []
+
+[36] [37] (./main.aux)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2020/03/25>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 9062 strings out of 468979
+ 147344 string characters out of 5452708
+ 852604 words of memory out of 5000000
+ 38061 multiletter control sequences out of 15000+600000
+ 681455 words of font info for 90 fonts, out of 8000000 for 9000
+ 36 hyphenation exceptions out of 8191
+ 89i,20n,117p,1518b,1557s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/tex-gyre/qtmr.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><d:/project-agere/tmp/latex-tools/TinyTeX/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on main.pdf (37 pages, 2429442 bytes).
+PDF statistics:
+ 255 PDF objects out of 1000 (max. 8388607)
+ 146 compressed objects within 2 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 101 words of extra memory for PDF output out of 10000 (max. 10000000)
+
